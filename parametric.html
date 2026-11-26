@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8"><title>花瓣宠物 · 造型实验室</title>
+  <link rel="stylesheet" href="./parametric.css">
+</head>
+<body>
+<header><a class="brand" href="./"><span class="brand-icon">✿</span> petal<span class="brand-light">/ lab</span></a><span class="header-note">把性格，变成看得见的模样。</span><span class="badge">3D 造型实验室</span></header>
+<main>
+ <section class="workspace">
+  <div class="intro"><div class="eyebrow">A LITTLE SHAPE, A LOT OF CHARACTER</div><h1>今天，长成什么样？</h1><p>从一颗圆滚滚，变成一朵小花。每个变化，都慢慢发生。</p></div>
+  <div class="viewport" id="viewport"><canvas id="scene" aria-label="可旋转的三维宠物预览"></canvas><div class="loading" id="loading">正在唤醒小家伙…</div><div class="stage-caption"><span id="pet-name">软软花瓣</span><span>固定厚度 · 实时变形</span></div><div class="view-tools" aria-label="观察视角"><button class="active" data-view="front">正面</button><button data-view="three">3/4</button><button data-view="side">侧面</button></div><div class="orbit-hint">拖动旋转 · 滚轮缩放</div></div>
+  <div class="presets"><div class="preset-heading"><span>给它一个起点</span><span>点击造型，观察自然过渡</span></div><div class="preset-grid" id="presets"></div></div>
+ </section>
+ <aside class="panel"><div class="panel-head"><div><div class="eyebrow">MAKE IT YOURS</div><h2>捏一只小伙伴</h2></div><button class="icon-button" id="reset" title="恢复初始造型" aria-label="恢复初始造型">↺</button></div>
+ <div class="panel-content"><div class="group"><h3>身体轮廓 <span>SHAPE</span></h3><div id="shape-controls"></div></div>
+ <div class="group"><h3>身体比例 <span>PROPORTION</span></h3><div id="proportion-controls"></div><div class="fixed-note"><span>侧面厚度</span><strong>固定 · 不随造型变化</strong></div></div>
+ <div class="group"><h3>一点个性 <span>PERSONALITY</span></h3><div id="personality-controls"></div><div class="color-label">身体颜色</div><div class="swatches" id="swatches"></div></div>
+ <div class="motion-row"><div><strong>呼吸与眨眼</strong><span>给它一点生命感</span></div><button id="motion" class="switch on" role="switch" aria-checked="true" aria-label="呼吸与眨眼"><i></i></button></div></div>
+ <div class="panel-footer"><button id="random" class="primary">✧ 随机遇见一只</button><button id="download" class="secondary">保存图片</button><span id="status" role="status">所有造型共用同一个三维网格</span></div>
+ </aside>
+</main><footer><span>一个身体，无数种可能。</span><span>参数化宠物 · 交互原型</span></footer>
+<script type="module" src="./parametric.js"></script>
+</body></html>
+
